@@ -92,13 +92,13 @@ mono_img = np.mean(img, axis=2)
 ```python
 
 ```***
-### Łączenie tabeli ( np.column_stack lub <code>np.concatenate</code> )
+### Łączenie tabeli ( `np.column_stack` lub `np.concatenate `)
 
 ```python
 
 ```
 ***
-### Losowanie wartości za pomocą np.random.choice .
+### Losowanie wartości za pomocą `np.random.choice` .
 
 ```python
 img = np.random.choice(255, size(50,50))
