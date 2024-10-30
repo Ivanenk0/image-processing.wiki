@@ -2,6 +2,7 @@
 ```python
 import numpy as np
 import matplotlib.pyplot as plt
+import skimage as ski
 ```
 ***
 ### Inicjalizacja wykresu i prezentacja sygnałów ( subplots , plot , imshow ).
@@ -66,4 +67,39 @@ n = [50,1000]
 
 for i in range(n[0]):
     noise += np.random.normal(two_dimension_sinus)
+```
+***
+### Wczytywanie obrazu z biblioteki scikit-image.
+
+```python
+cat = ski.data.chelsea()
+```
+***
+### Uśrednienie kanałów barwnych obrazu
+
+```python
+mono_img = np.mean(img, axis=2)
+```
+***
+### Redukcja rozmiaru obrazu przez podpróbkowanie.
+
+```python
+
+```
+***
+### Określenie współrzędnych pikseli.
+
+```python
+
+```***
+### Łączenie tabeli ( np.column_stack lub <code>np.concatenate</code> )
+
+```python
+
+```
+***
+### Losowanie wartości za pomocą np.random.choice .
+
+```python
+img = np.random.choice(255, size(50,50))
 ```
