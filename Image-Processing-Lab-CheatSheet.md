@@ -107,3 +107,14 @@ img = np.random.choice(255, size(50,50))
 num_points = 1000
 random_indices = np.random.choice(len(coords), size=num_points, replace=False)
 ```
+***
+### Generacja wybrakowanego sygnału .
+
+```python
+num_points = 1000
+random_indices = np.random.choice(len(coords), size=num_points, replace=False)
+sampled_coords = coords[random_indices]
+sampled_intensities = intensities[random_indices]
+
+ax[1].scatter(sampled_coords[:, 0], sampled_coords[:, 1], c=sampled_intensities, cmap='binary_r')
+```
