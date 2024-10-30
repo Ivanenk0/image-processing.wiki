@@ -103,4 +103,7 @@ mono_img = np.mean(img, axis=2)
 
 ```python
 img = np.random.choice(255, size(50,50))
+
+num_points = 1000
+random_indices = np.random.choice(len(coords), size=num_points, replace=False)
 ```
