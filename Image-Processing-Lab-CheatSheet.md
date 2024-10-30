@@ -91,7 +91,8 @@ mono_img = np.mean(img, axis=2)
 
 ```python
 
-```***
+```
+***
 ### Łączenie tabeli ( `np.column_stack` lub `np.concatenate `)
 
 ```python
