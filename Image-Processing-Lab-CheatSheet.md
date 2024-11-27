@@ -22,6 +22,11 @@ ax[0,0].set_title('Mono')
 ```python
 ax[0,0].plot(x, y)
 ```
+
+```python
+fig1.savefig("zad_1_result")
+```
+
 ***
 ### Próbkowanie funkcji liniowej ( np.linspace ). 
 
