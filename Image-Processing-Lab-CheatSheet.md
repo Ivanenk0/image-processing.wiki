@@ -3,6 +3,9 @@
 import numpy as np
 import matplotlib.pyplot as plt
 import skimage as ski
+from skimage.transform import resize
+from scipy.ndimage import gaussian_filter, correlate
+import pywt
 ```
 ***
 ### Inicjalizacja wykresu i prezentacja sygnałów ( subplots , plot , imshow ).
